@@ -64,7 +64,7 @@ En Windows se recomienda Git Bash o WSL con Docker Desktop. El repositorio fija 
 Desde la raíz del repositorio:
 
 ```bash
-git clone https://github.com/eduardo-adame/farmacia-vida-prototipo.git
+git clone https://github.com/reyesLizandro-Dev/farmacia-vida-prototipo.git
 cd farmacia-vida-prototipo
 chmod +x setup.sh
 ./setup.sh
